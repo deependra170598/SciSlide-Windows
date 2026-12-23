@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SciSlide for Windows</title><link rel="icon" href="assets/SciSlide.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5fb;color:#16284a;font:17px/1.55 system-ui,sans-serif}main{width:min(1140px,90%);margin:auto;padding:28px 0 54px}header,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header img{width:46px;border-radius:12px}header strong{font-size:23px;letter-spacing:-1px}small{color:#546081;margin-left:auto}h1{font-size:clamp(37px,6vw,72px);line-height:1.08;letter-spacing:-.05em;margin:56px 0 18px;max-width:850px}p{max-width:710px}a{color:#4435bb}#download{display:inline-block;background:#5146d9;color:white;text-decoration:none;padding:13px 22px;border-radius:9px;font-weight:600;margin:10px 0 0}figure{margin:38px 0 24px}figure img{display:block;width:100%;border-radius:10px;box-shadow:0 12px 32px #14295b1a}footer,.note{font-size:14px;color:#535f79}
+</style></head><body><main>
+<header><img src="assets/SciSlide.png" alt=""><strong>SciSlide</strong><small>WINDOWS x64 &nbsp; / &nbsp; 0.19.1 BETA</small></header>
+<h1>Put equations, figures and ink on the same slide.</h1>
+<p>Build a scientific presentation offline, annotate it as you speak and share a PowerPoint or PDF copy. Take your editable project to Android or Ubuntu with JSON export.</p>
+<a id="download" href="INSTALL.md">Installation guide</a>
+<p class="note">Unsigned beta for Windows 10 and 11. Requires Edge or Chrome and .NET Framework 4.8.</p>
+<figure><img src="screenshots/editor.png" alt="SciSlide showing a Fourier expansion on a heavy-ion physics slide"></figure>
+<footer>© 2026 Deependra Sharma <a href="docs/Quick-Start.md">Quick start</a><a href="PRIVACY.md">Privacy</a><a href="SECURITY.md">Security</a></footer>
+</main><script>
+const owner=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i),repo=location.pathname.split('/')[1];
+if(owner&&/^[a-z0-9_.-]+$/i.test(repo)&&repo!=='index.html'){
+ const url='https://github.com/'+owner[1]+'/'+repo;
+ const a=document.getElementById('download');a.href=url+'/releases';a.textContent='View Windows releases';
+ document.querySelectorAll('footer a').forEach(link=>link.href=url+'/blob/HEAD/'+link.getAttribute('href'))
+}
+</script></body></html>

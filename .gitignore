@@ -1,0 +1,16 @@
+*.exe
+*.zip
+*.pfx
+*.p12
+*.key
+*.dpapi
+*.cer
+*.pem
+*.scislide
+*.private.json
+*-private.json
+Private/
+Release/
+node_modules/
+Thumbs.db
+desktop.ini

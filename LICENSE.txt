@@ -1,0 +1,4 @@
+SciSlide for Windows
+Copyright © 2026 Deependra Sharma. All rights reserved.
+
+This repository contains public documentation for the Windows distribution of SciSlide. The application source code is not included.
