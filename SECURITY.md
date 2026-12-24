@@ -1,6 +1,13 @@
 # Security
 
-Version 0.19.1 Beta is unsigned. Obtain the package from the publisher's release page. Check its SHA-256 value and follow your organization's security policy. A checksum alone cannot verify publisher identity.
+SciSlide 0.19.2 Beta 1 uses a self-signed test certificate for the launcher, update helper and installer. Windows does not publicly trust this certificate. Verify the ZIP against a checksum obtained independently from the maintainer. A hash alone cannot establish publisher identity.
+
+- Signer — SciSlide Private Beta 2026
+- Test certificate thumbprint — D5670BA0706B2096A8C19A6A2C698477AE1401CF
+- Expiration — 24 December 2028. No trusted timestamp.
+- [Verification and installation](INSTALL.md)
+
+Keep automatic update checks off. This updater cannot access private releases. Stop if a signature or checksum differs or if Windows reports a security alert.
 
 Keep security protections enabled. Never install a test certificate as a trusted root to run this beta.
 

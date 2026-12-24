@@ -2,9 +2,9 @@
 
 Create scientific presentations with equations, figures, tables and handwritten annotations. SciSlide runs locally in a dedicated Edge or Chrome window.
 
-**Windows x64 · 0.19.1 Beta · Unsigned**
+**Windows x64 · 0.19.2 Beta 1 · Self-signed private build**
 
-Open **Releases** in this repository and look for the Windows beta ZIP under Assets. Read the [installation guide](INSTALL.md) before starting.
+Use the ZIP supplied by the maintainer or the private release assets if available. [Verify the download and install manually](INSTALL.md). Windows does not publicly trust this test certificate. Leave automatic updates off.
 
 ![SciSlide editor with a heavy-ion physics slide and a selected equation](screenshots/editor.png)
 
